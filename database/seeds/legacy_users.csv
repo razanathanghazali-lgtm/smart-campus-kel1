@@ -1,0 +1,9 @@
+﻿name,email,nim_nip,nim_legacy,faculty,study_program,role,academic_status,last_login_at,password
+Rani Anggraini,Rani@Kampus.ac.id,1000 0000-99,1000 0000-99,Fakultas Teknik,Teknik Informatika,student,active,2026-11-20 09:00,password
+Rani Anggraini,rani@kampus.ac.id,1000000099,,Fakultas Teknik,Teknik Informatika,student,active,2026-11-25 08:00,
+Rani A. Ngraini,RANI@kampus.ac.id,,1000000099,,,student,,2026-11-22 10:00,
+Budi Santoso,budi@kampus.ac.id,0000000002,0000000002,Fakultas Teknik,Teknik Industri,lecturer,active,2026-11-18 14:00,password
+Budi S. Noto,budi@kampus.ac.id,0002,,Fakultas Teknik,,lecturer,,,
+Sinta Permata,sinta@kampus.ac.id,1000000003,,Fakultas Ekonomi,Manajemen,student,leave,2026-11-15,
+Ambiguous A,ambiguous@kampus.ac.id,7777777777,,,,student,,,
+Ambiguous B,ambiguous-other@kampus.ac.id,7777777777,,,,student,,,

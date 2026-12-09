@@ -1,0 +1,50 @@
+[
+    {
+        "nim": "1000000001",
+        "name": "Rani Anggraini",
+        "faculty": "Fakultas Teknik",
+        "study_program": "Teknik Informatika",
+        "semester": 5,
+        "status": "active"
+    },
+    {
+        "nim": "1000000002",
+        "name": "Dr. Budi Santoso",
+        "faculty": "Fakultas Teknik",
+        "study_program": "Teknik Industri",
+        "semester": 12,
+        "status": "active"
+    },
+    {
+        "nim": "1000000003",
+        "name": "Sinta Permata",
+        "faculty": "Fakultas Ekonomi",
+        "study_program": "Manajemen",
+        "semester": 3,
+        "status": "active"
+    },
+    {
+        "nim": "2222222222",
+        "name": "Eko Saputra",
+        "faculty": "Fakultas Hukum",
+        "study_program": "Ilmu Hukum",
+        "semester": 4,
+        "status": "leave"
+    },
+    {
+        "nim": "3333333333",
+        "name": "Dewi Lestari",
+        "faculty": "Fakultas Kedokteran",
+        "study_program": "Pendidikan Dokter",
+        "semester": 10,
+        "status": "graduated"
+    },
+    {
+        "nim": "9999999999",
+        "name": "NIM Simulasi Lambat",
+        "faculty": "Fakultas Teknik",
+        "study_program": "Teknik Informatika",
+        "semester": 1,
+        "status": "active"
+    }
+]
